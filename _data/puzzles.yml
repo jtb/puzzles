@@ -1496,6 +1496,17 @@
   desc: Missing wingnut
   tag: keyandring
 
+- name: "World's Fair 1893 Key and Ring"
+  img: IMG_5265.JPG
+  type: Disassembly
+  maker: Nicol and Co.
+  date: 1893
+  material: brass
+  patent: US528018
+  desc: "Comes with Note: This key and chain is a puzzel. to put ring over key and take it off. I got it at Chicago World's Fair 1893"
+  aquired: 2026114
+  tag: keyandring
+
 - name: Chinese Tangram
   img: IMG_6684.JPG
   type: Assembly
@@ -2044,6 +2055,14 @@
   desc: Definitely German but unsure of manufactuer.
   tag: German1
 
+- name: 4 Vexirspiele zur Unterhaltung und Erheiterung
+  img: IMG_5262.JPG
+  type: Set
+  material: wire
+  desc: 4 Puzzles for Entertainment and Amusement (German)
+  aquired: 20161104
+  tag: German4
+
 - name: Handmade Wire Puzzle Set
   img: IMG_8531.JPG
   type: Set
@@ -2231,14 +2250,51 @@
   advert: "Snider's Soups, Catsups, Sauces"
   aquired: 20241118
 
-- name: Louisiana Purchase Exposition
+- name: St. Louis Exposition
   img: IMG_6508.jpeg
   type: Sliding
   material: metal plate
-  tag: perplexity
+  tag: perplexity worlds fair
   date: 1904
   event: Louisiana Purchase Exposition
   desc: Same as Perplexity Puzzle
+
+- name: Louisiana Purchase Exposition
+  img: IMG_5263.JPG
+  type: Sliding
+  material: metal plate
+  tag: perplexity worlds fair
+  date: 1904
+  event: Louisiana Purchase Exposition
+  desc: Same as Perplexity Puzzle
+  aquired: 20261116
+
+- name: "Captive Ring Goblet 1904 World's Fair"
+  img: IMG_5254.JPG
+  date: 1904
+  type: Impossible Object
+  tag: worlds fair goblet
+  material: wood
+  aquired: 20260919
+  desc: "'1904 World's Fair St. Louis' on bottom"
+
+- name: "Captive Ring Goblet 1893 World's Fair"
+  img: IMG_5256.JPG
+  date: 1893
+  type: Impossible Object
+  tag: worlds fair goblet
+  material: wood
+  aquired: 20260919
+  desc: "'World's Fair Chicago 1893' on bottom"
+
+- name: Eggs Puzzle
+  img: IMG_5258.JPG
+  maker: Jeux et Jouets Francais
+  type: Assembly
+  tag: JJF
+  material: wood
+  aquired: 20260927
+  desc: Originally came in set of 4
 
 - name: Grindelwald Vesta Box
   img: IMG_6494.jpeg
@@ -2252,6 +2308,55 @@
   tag: edelweiss
   material: wood
   aquired: 20250213
+  desc: S1, uncommon
+
+- name: Lauterbrunnen Edelweiss Box
+  img: IMG_4590.JPG
+  type: Puzzle Box
+  tag: edelweiss
+  material: wood
+  aquired: 20260718
+  desc: F1b, common
+
+- name: Jnterlaken Edelweiss Pocket Watch Box
+  img: IMG_5249.JPG
+  type: Puzzle Box
+  tag: edelweiss
+  material: wood
+  aquired: 20260326
+  desc: similar to X8, common
+
+- name: Jnterlaken Edelweiss Box
+  img: IMG_5252.JPG
+  type: Puzzle Box
+  tag: edelweiss
+  material: wood
+  aquired: 20261026
+  desc: B3, rare
+
+- name: Alpine Rose Box
+  img: IMG_5250.JPG
+  type: Puzzle Box
+  tag: edelweiss
+  material: wood
+  aquired: 20261204
+  desc: T13, rare
+
+- name: 3 Panel Edelweiss Box
+  img: IMG_5251.JPG
+  type: Puzzle Box
+  tag: edelweiss
+  material: wood
+  aquired: 20260919
+  desc: T5, common
+
+- name: Stippled Edelweiss Box
+  img: IMG_5253.JPG
+  type: Puzzle Box
+  tag: edelweiss
+  material: wood
+  aquired: 20260905
+  desc: F10, uncommon
 
 - name: "Shackman Painted Doll"
   img: IMG_0362.JPG
@@ -2625,7 +2730,19 @@
   patent: US732954
   designer: Edward S Mowry
   date: early 1900s
+  tag: mowry
   desc: "Faint engraving, but I believe it says Link The Link, Pat July 7 '03"
+
+- name: S&S
+  img: IMG_5264.JPG
+  type: Tanglement
+  material: cast
+  patent: US732954
+  designer: Edward S Mowry
+  date: early 1900s
+  aquired: 20261110
+  tag: mowry
+  desc: Gold and Silver colored
 
 - name: Trapeze Acrobat
   img: IMG_0523.JPG
@@ -3974,13 +4091,6 @@
   desc: Possibly from Peru or Ecuador, 1960s
   aquired: 20260717
 
-- name: Lauterbrunnen Edelweiss Box
-  img: IMG_4590.JPG
-  type: Puzzle Box
-  tag: edelweiss
-  material: wood
-  aquired: 20260718
-
 - name: Hexago (CT430)
   img: IMG_4550.JPG
   type: Interlocking
@@ -4002,6 +4112,22 @@
   type: Interlocking
   material: wood
   aquired: 20260417
+
+- name: 20 piece burr
+  img: IMG_5260.JPG
+  type: Interlocking
+  material: wood
+  aquired: 20261108
+  tag: crownofthorns
+  desc: From England. Unusual form.
+
+- name: 16 piece burr
+  img: IMG_5261.JPG
+  type: Interlocking
+  material: wood
+  aquired: 20261108
+  tag: crownofthorns
+  desc: From England. Unusual form.
 
 - name: Pin-Hole Puzzle
   img: IMG_4588.JPG
